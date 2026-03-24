@@ -1,16 +1,61 @@
-# React + Vite
+📝 Gerenciador de Tarefas (To-Do List)
+Este é uma aplicação web completa desenvolvida com React, focada no gerenciamento eficiente de tarefas diárias. O projeto utiliza as melhores práticas modernas, como navegação entre páginas, persistência de dados e gerenciamento de estado global.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Funcionalidades
+Listagem de Tarefas: Visualização clara de todas as atividades pendentes.
 
-Currently, two official plugins are available:
+Adição de Tarefas: Página dedicada para cadastrar novas missões.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Exclusão com Ícones: Botão intuitivo com ícone de lixeira para remover tarefas.
 
-## React Compiler
+Persistência Local: As tarefas ficam salvas no navegador (LocalStorage), então não somem ao atualizar a página.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Navegação Fluida: Transição entre telas sem recarregamento de página usando React Router.
 
-## Expanding the ESLint configuration
+Estado Global: Uso de Context API para que todas as telas acessem a mesma lista de tarefas.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Tecnologias Utilizadas
+React: Biblioteca principal para a interface.
+
+Vite: Ferramenta de build e desenvolvimento ultra-rápida.
+
+React Router Dom: Gerenciamento de rotas e navegação.
+
+Context API: Gerenciamento de estado global (Hooks useContext, useState, useEffect).
+
+React Icons: Ícones modernos e escaláveis.
+
+JavaScript (ES6+): Lógica e manipulação de dados.
+
+💻 Como rodar o projeto
+Clone o repositório:
+
+Bash
+git clone https://github.com/seu-usuario/gerenciar-tarefas.git
+Acesse a pasta do projeto:
+
+Bash
+cd gerenciar-tarefas
+Instale as dependências:
+
+Bash
+npm install
+Inicie o servidor de desenvolvimento:
+
+Bash
+npm run dev
+Acesse no seu navegador:
+http://localhost:5173 (ou a porta indicada no seu terminal).
+
+🧠 Aprendizados Relevantes
+Durante o desenvolvimento deste projeto, aprofundei meus conhecimentos em:
+
+Arquitetura de Contexto: Como centralizar a lógica de dados para evitar o "Prop Drilling".
+
+Ciclo de Vida com Hooks: Uso do useEffect para sincronizar o estado com o localStorage.
+
+UX/UI Básica: Implementação de feedbacks visuais (cores verde/vermelho) e ícones para melhorar a experiência do usuário.
+
+Solução de Problemas (Debugging): Resolução de erros de importação, análise de análise de dependências e configuração do ambiente Vite.
+
+Desenvolvido com dedicação por [Junior Tomé] 🚀
